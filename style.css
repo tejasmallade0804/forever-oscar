@@ -1,0 +1,355 @@
+
+/* =========================================
+   OSCAR'S MEMORIAL
+   Forest Green | Ivory | Warm Gold
+========================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --forest: #173d32;
+  --deep-green: #102e26;
+  --sage: #789486;
+  --cream: #f8f3e9;
+  --ivory: #fffdf8;
+  --gold: #c9a76a;
+  --text: #39463e;
+  --muted: #778078;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background: var(--forest);
+  color: var(--text);
+  line-height: 1.8;
+}
+
+/* Navigation */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 20px;
+  background: rgba(16, 46, 38, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(201, 167, 106, 0.2);
+}
+
+.navbar a {
+  color: #f8f3e9;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: var(--gold);
+}
+
+/* Main sections */
+
+section {
+  padding: 85px 10%;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-weight: normal;
+}
+
+h2 {
+  font-size: 36px;
+  color: var(--forest);
+  margin-bottom: 22px;
+}
+
+p {
+  font-size: 17px;
+  margin: 14px 0;
+}
+
+/* Small section headings */
+
+.eyebrow {
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Hero section */
+
+.hero {
+  min-height: 620px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 110px 12%;
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(120, 148, 134, 0.25),
+      transparent 65%
+    ),
+    var(--forest);
+  color: var(--cream);
+}
+
+.hero h1 {
+  max-width: 850px;
+  color: var(--cream);
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.2;
+  margin-bottom: 25px;
+  animation: fadeUp 1s ease;
+}
+
+.hero-text {
+  max-width: 650px;
+  color: #e1e5dc;
+  font-size: 19px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+.hero-note {
+  color: #d4c19a;
+  font-size: 15px;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+/* Music button */
+
+#musicBtn {
+  padding: 14px 32px;
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--cream);
+  border-radius: 40px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#musicBtn:hover {
+  background: var(--gold);
+  color: var(--deep-green);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* About section */
+
+.about {
+  background: var(--cream);
+  padding-top: 95px;
+  padding-bottom: 95px;
+}
+
+.about p:not(.eyebrow) {
+  max-width: 720px;
+  margin: 18px auto;
+  color: #606b61;
+}
+
+/* Memories section */
+
+.memories {
+  background: var(--ivory);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 45px;
+}
+
+.card {
+  padding: 35px 25px;
+  background: var(--cream);
+  border: 1px solid #e8dfcf;
+  border-radius: 16px;
+  transition: transform 0.35s ease,
+              box-shadow 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(23, 61, 50, 0.1);
+}
+
+.card h3 {
+  color: #9b7950;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #657067;
+  font-size: 15px;
+}
+
+/* Photo gallery */
+
+.photos {
+  background: var(--cream);
+}
+
+.gallery-intro {
+  color: var(--muted);
+  margin-bottom: 35px;
+}
+
+/* Beautiful Square Photo Gallery */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1050px;
+  margin: 40px auto 0;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+
+  border-radius: 18px;
+  border: 5px solid white;
+
+  box-shadow: 0 8px 25px rgba(23, 61, 50, 0.13);
+
+  transition: transform 0.4s ease,
+              box-shadow 0.4s ease;
+
+  cursor: pointer;
+}
+
+.gallery img:hover {
+  transform: translateY(-7px) scale(1.025);
+  box-shadow: 0 15px 35px rgba(23, 61, 50, 0.2);
+}
+
+/* Show the top of the third photo so Oscar's eyes are not cut off */
+.gallery img:nth-child(3) {
+  object-position: center top;
+}
+
+/* Footer */
+
+.footer {
+  background: var(--deep-green);
+  color: var(--cream);
+  text-align: center;
+  padding: 35px 20px;
+  border-top: 1px solid rgba(201, 167, 106, 0.3);
+}
+
+.footer p {
+  font-size: 14px;
+  margin: 7px;
+}
+
+.footer p:first-child {
+  color: var(--gold);
+}
+
+/* Animation */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Keyboard accessibility */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 5px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 750px) {
+
+  .navbar {
+    gap: 18px;
+    flex-wrap: wrap;
+    padding: 16px 10px;
+  }
+
+  .navbar a {
+    font-size: 12px;
+  }
+
+  section {
+    padding: 65px 7%;
+  }
+
+  .hero {
+    min-height: 540px;
+    padding: 80px 7%;
+  }
+
+  .hero-text {
+    font-size: 16px;
+  }
+
+  h2 {
+    font-size: 29px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+    max-width: 450px;
+  }
+
+  .gallery img {
+    height: 320px;
+  }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
